@@ -165,7 +165,8 @@
 	        Eg: git rebase master
 
     GIT Reset:
-	     Moves the pointer of the current branch to the said commit. This is useful if we want to undo commits.
+           a) git reset --hard origin/<branch> 
+           b) To move the pointer of the current branch to the said commit. This is useful if we want to undo commits.
         	Eg: Say the current brach has log history as follows:
 	        	22a50bad272321f1c97d6c7b822f98685e8f6163 File1 - Commit3 - MR
 		        162e93ab37661687695b39cb1bd7bb83aa9aad0e File1 - Commit2 - MR
