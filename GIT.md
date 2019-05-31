@@ -1,4 +1,5 @@
-   The branch specific git information is located directly under that git repository folder.
+   
+    The branch specific git information is located directly under that git repository folder.
            Eg: myproject/.git/refs/heads
 
     GIT Clear Screen : CTRL+L
